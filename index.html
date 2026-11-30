@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Factory | Painel</title>
+<style>
+:root{--bg:#eceef0;--white:#fff;--ink:#17191c;--muted:#626970;--line:#c9cdd2;--blue:#25282c;--blue2:#dfe2e6;--green:#414a44;--greenbg:#e2e5e3;--orange:#68645d;--orangebg:#e6e5e2;--shadow:0 8px 28px rgba(20,22,25,.075)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:1240px;margin:auto;padding:28px 34px 38px}.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:27px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:#202327;color:#fff;display:grid;place-items:center;font-size:22px}.brand h1{font-size:16px;margin:0;letter-spacing:.2px}.brand p{font-size:11px;color:var(--muted);margin:3px 0 0}.live{background:var(--greenbg);color:var(--green);font-size:11px;font-weight:700;padding:8px 12px;border-radius:30px}.hero{background:linear-gradient(115deg,#17191c,#42464b);color:#fff;border-radius:20px;padding:27px 30px;margin-bottom:21px;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:var(--shadow)}.hero h2{font-size:23px;letter-spacing:-.5px;margin:0 0 8px}.hero p{font-size:13px;color:#d9e5fa;line-height:1.6;margin:0;max-width:670px}.hero-tag{background:#ffffff1c;border:1px solid #ffffff35;padding:11px 14px;border-radius:12px;font-size:11px;white-space:nowrap}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px}.stat,.panel{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.stat{padding:17px 18px}.stat-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}.ico{width:32px;height:32px;border-radius:10px;background:#d5d9de;border:1px solid #c2c7cd;display:grid;place-items:center;font-size:15px}.num{font-size:27px;font-weight:800;letter-spacing:-1px;margin:11px 0 2px}.sub{font-size:10px;color:var(--muted)}.section-title{margin:26px 0 12px}.section-title h3{font-size:17px;margin:0}.section-title p{font-size:11px;color:var(--muted);margin:5px 0 0}.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}.panel{padding:21px}.panel h3{font-size:15px;margin:0 0 5px}.desc{font-size:11px;color:var(--muted);margin:0 0 18px;line-height:1.5}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field label{display:block;font-size:11px;font-weight:800;color:#4b5158;margin-bottom:6px}.field input,.field select{width:100%;border:1px solid #c6cbd1;border-radius:9px;padding:11px 10px;background:#f0f1f2;font:inherit;font-size:13px;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #33333316}.btn{border:0;border-radius:10px;background:var(--blue);color:white;font-weight:800;padding:13px 17px;font-size:12px;cursor:pointer;margin-top:16px;width:100%}.btn:hover{background:#17191c}.hint{font-size:10px;color:var(--muted);margin-top:10px;line-height:1.5}.result{display:none;margin-top:15px;padding:14px;border-radius:12px;background:#e9ebed;border:1px solid #c7ccd1}.result.show{display:block}.result strong{font-size:13px}.prob-line{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin:12px 0 6px}.track{height:8px;background:#cfd3d8;border-radius:20px;overflow:hidden}.fill{height:100%;width:0;background:var(--green);border-radius:20px;transition:width .3s}.notice{font-size:10px;color:#9a6b1b;background:var(--orangebg);border:1px solid #f3e4c6;padding:10px 12px;border-radius:10px;margin-top:13px;line-height:1.5}.chartbox{height:250px}.chartbox canvas{width:100%;height:100%}.legend{font-size:10px;color:var(--muted);display:flex;gap:16px}.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-right:5px}.legend i.orange{background:var(--orange)}.history{margin-top:17px}.historytop{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px}.historytop h3{margin:0}.export{background:#e7e9eb;border:1px solid #c4c9cf;border-radius:8px;padding:8px 11px;font-size:11px;font-weight:700;color:#53627a;cursor:pointer}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;min-width:620px}th{text-align:left;color:#555c64;font-size:9px;letter-spacing:.6px;padding:11px;border-bottom:1px solid var(--line)}td{padding:12px 11px;border-bottom:1px solid #dfe2e5;font-size:11px;color:#454c53}tbody tr:last-child td{border:0}.badge{padding:5px 8px;border-radius:20px;font-size:9px;font-weight:800}.badge.ok{background:var(--greenbg);color:var(--green)}.badge.alert{background:var(--orangebg);color:#b87813}.empty{text-align:center;color:#656d75;padding:24px;background:#f0f1f2}.foot{text-align:center;color:#9aa5b5;font-size:10px;margin-top:24px}
+@media(max-width:900px){.wrap{padding:22px 18px}.stats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}}@media(max-width:560px){.wrap{padding:17px 12px}.hero{padding:22px;display:block}.hero-tag{display:inline-block;margin-top:16px}.header{margin-bottom:18px}.stats{gap:9px}.stat{padding:14px}.num{font-size:23px}.fields{gap:10px}.panel{padding:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="header">
+ <div class="brand"><div class="logo">⚙</div><div><h1>Smart Factory 4.0</h1><p>Manutenção preditiva · Painel de controle</p></div></div>
+ <div class="live">● Painel demonstrativo</div>
+</header>
+<section class="hero">
+ <div><h2>Olá! Bem-vindo ao monitoramento.</h2><p>Veja como estão as condições das máquinas. Informe os dados de funcionamento, faça uma análise e acompanhe os resultados em um só lugar.</p></div>
+ <div class="hero-tag">✦ Inteligência artificial · Random Forest</div>
+</section>
+<section class="stats">
+ <div class="stat"><div class="stat-head">Análises realizadas <span class="ico">▤</span></div><div class="num" id="total">0</div><div class="sub">Nesta demonstração</div></div>
+ <div class="stat"><div class="stat-head">Alertas <span class="ico" style="background:#fff4e3">⚠</span></div><div class="num" id="alerts">0</div><div class="sub">Acima de 50% de probabilidade</div></div>
+ <div class="stat"><div class="stat-head">Sem alerta <span class="ico" style="background:#eaf8f2">✓</span></div><div class="num" id="safe">0</div><div class="sub">Abaixo de 50% de probabilidade</div></div>
+ <div class="stat"><div class="stat-head">F1-score do modelo <span class="ico" style="background:#f1edff">✧</span></div><div class="num">70,97%</div><div class="sub">Resultado obtido no teste do Colab</div></div>
+</section>
+<div class="section-title"><h3>Faça uma análise</h3><p>Preencha os dados abaixo e clique no botão para ver o resultado.</p></div>
+<section class="layout">
+ <div class="panel">
+  <h3>Dados da máquina</h3><p class="desc">Use os valores de exemplo ou informe outros parâmetros operacionais.</p>
+  <div class="fields">
+   <div class="field"><label>Tipo de máquina</label><select id="tipo"><option value="L">L — Baixa</option><option value="M">M — Média</option><option value="H">H — Alta</option></select></div>
+   <div class="field"><label>Temperatura do ar (K)</label><input id="ar" type="number" value="298"></div>
+   <div class="field"><label>Temperatura do processo (K)</label><input id="proc" type="number" value="308"></div>
+   <div class="field"><label>Rotação (rpm)</label><input id="rot" type="number" value="1500"></div>
+   <div class="field"><label>Torque (Nm)</label><input id="torque" type="number" value="30"></div>
+   <div class="field"><label>Desgaste (min)</label><input id="desg" type="number" value="20"></div>
+  </div>
+  <button class="btn" id="run">ANALISAR MÁQUINA →</button>
+  <div class="result" id="result"><strong id="status">Resultado da análise</strong><div class="prob-line"><span>Probabilidade ilustrativa</span><b id="pct">0%</b></div><div class="track"><div class="fill" id="fill"></div></div><p class="hint" id="resultnote"></p></div>
+  <div class="notice"><b>Sobre esta demonstração:</b> a análise de entrada usa uma pontuação ilustrativa, não o modelo Random Forest original. Para obter previsões reais, é necessário conectar o modelo treinado no Google Colab.</div>
+ </div>
+ <div class="panel">
+  <h3>Gráfico de monitoramento</h3><p class="desc">Acompanhe a probabilidade ilustrativa de cada análise.</p>
+  <div class="chartbox"><canvas id="chart"></canvas></div>
+  <div class="legend"><span><i></i>Probabilidade</span><span><i class="orange"></i>Limite de alerta (50%)</span></div>
+ </div>
+</section>
+<section class="panel history">
+ <div class="historytop"><div><h3>Histórico de análises</h3><p class="desc" style="margin:4px 0 0">Os resultados realizados aparecem nesta tabela.</p></div><button class="export" id="csv">↓ Exportar CSV</button></div>
+ <div class="scroll"><table><thead><tr><th>ANÁLISE</th><th>TIPO</th><th>TEMP. AR</th><th>ROTAÇÃO</th><th>TORQUE</th><th>DESGASTE</th><th>PROBABILIDADE</th><th>RESULTADO</th></tr></thead><tbody id="rows"><tr><td colspan="8" class="empty">Nenhuma análise ainda. Faça o primeiro teste acima.</td></tr></tbody></table></div>
+</section>
+<div class="foot">Smart Factory 4.0 · Protótipo acadêmico de manutenção preditiva</div>
+</div>
+<script>
+const data = [];
+const el = id => document.getElementById(id);
+function drawChart(){
+ const c=el('chart'); if(!c) return; const ctx=c.getContext('2d');
+ const w=c.clientWidth||600,h=c.clientHeight||220,d=window.devicePixelRatio||1;
+ c.width=w*d;c.height=h*d;ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h);
+ const p={l:36,r:12,t:12,b:28},cw=w-p.l-p.r,ch=h-p.t-p.b;
+ ctx.font='10px system-ui';ctx.fillStyle='#8995a7';ctx.strokeStyle='#e5e7eb';
+ [0,25,50,75,100].forEach(n=>{const y=p.t+ch*(1-n/100);ctx.beginPath();ctx.moveTo(p.l,y);ctx.lineTo(w-p.r,y);ctx.stroke();ctx.fillText(n+'%',2,y+3)});
+ if(!data.length){ctx.textAlign='center';ctx.fillText('O gráfico aparece após a primeira análise',w/2,h/2);return;}
+ const x=i=>p.l+(data.length===1?cw/2:i*cw/(data.length-1)),y=v=>p.t+ch*(1-v/100);
+ ctx.beginPath();ctx.strokeStyle='#555';ctx.lineWidth=2;data.forEach((r,i)=>i?ctx.lineTo(x(i),y(r.prob)):ctx.moveTo(x(i),y(r.prob)));ctx.stroke();
+ data.forEach((r,i)=>{ctx.beginPath();ctx.fillStyle=r.falha?'#77736b':'#303338';ctx.arc(x(i),y(r.prob),4,0,Math.PI*2);ctx.fill()});
+}
+function refresh(){
+ el('total').textContent=data.length;el('alerts').textContent=data.filter(r=>r.falha===1).length;el('safe').textContent=data.filter(r=>r.falha===0).length;
+ el('rows').innerHTML=data.length?data.slice().reverse().map(r=>`<tr><td>#${r.n}</td><td>${r.tipo}</td><td>${r.ar}</td><td>${r.rot}</td><td>${r.torque}</td><td>${r.desg}</td><td><b>${r.prob.toFixed(2)}%</b></td><td>${r.falha===1?'POSSÍVEL FALHA':'SEM FALHA DETECTADA'}</td></tr>`).join(''):`<tr><td colspan="8" class="empty">Nenhuma análise ainda.</td></tr>`;
+ drawChart();
+}
+el('run').addEventListener('click',async()=>{
+ const keys=['ar','proc','rot','torque','desg'];
+ if(keys.some(k=>el(k).value==='')){alert('Preencha todos os campos.');return;}
+ const v={tipo:el('tipo').value,ar:Number(el('ar').value),proc:Number(el('proc').value),rot:Number(el('rot').value),torque:Number(el('torque').value),desg:Number(el('desg').value)};
+ const b=el('run');b.disabled=true;b.textContent='ANALISANDO...';
+ try{
+  const resp=await fetch('/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(v)});
+  if(!resp.ok)throw new Error(await resp.text());const out=await resp.json();
+  const falha=Number(out.falha),prob=Number(out.probabilidade);
+  data.push({...v,falha,prob,n:data.length+1});
+  el('result').classList.add('show');el('status').textContent=out.status;el('pct').textContent=prob.toFixed(2)+'%';el('fill').style.width=Math.max(0,Math.min(100,prob))+'%';
+  el('resultnote').textContent='Probabilidade estimada pelo modelo Random Forest treinado. O resultado é uma estimativa, não uma garantia de ocorrência ou ausência de falha.';
+  refresh();
+ }catch(e){console.error(e);alert('Não foi possível analisar. Verifique o servidor. Detalhe: '+e.message)}
+ finally{b.disabled=false;b.textContent='ANALISAR MÁQUINA →'}
+});
+el('csv').addEventListener('click',()=>{
+ if(!data.length){alert('Faça uma análise antes de exportar.');return;}
+ const lines=['Analise;Tipo;Temperatura_ar_K;Temperatura_processo_K;Rotacao_rpm;Torque_Nm;Desgaste_min;Probabilidade_modelo;Resultado',...data.map(r=>[r.n,r.tipo,r.ar,r.proc,r.rot,r.torque,r.desg,r.prob.toFixed(2),r.falha?'Possível falha':'Sem falha detectada'].join(';'))];
+ const url=URL.createObjectURL(new Blob(['\ufeff'+lines.join('\n')],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='historico_smart_factory.csv';a.click();URL.revokeObjectURL(url);
+});
+window.addEventListener('resize',drawChart);drawChart();
+</script>
+</body></html>
